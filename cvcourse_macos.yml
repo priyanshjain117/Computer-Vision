@@ -1,0 +1,15 @@
+name: cv_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - jupyter
+  - numpy
+  - pandas
+  - pillow
+  - scikit-learn
+  - scipy
+  - opencv
+  - pip
+  - tensorflow  # This will install the Apple-optimized version
