@@ -1,2 +1,8 @@
-# Ignore the entire path to the external drive folder
+# Ignore the specific folder and all its contents
 Computer-Vision-with-Python/
+**/Computer-Vision-with-Python/
+
+# System and environment files
+.DS_Store
+cv_env/
+miniconda/
